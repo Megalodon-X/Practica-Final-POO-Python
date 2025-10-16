@@ -1,0 +1,12 @@
+Solucion a probelma real usando POO
+Una tienda de mascotas local llamada "Patas Felices" quiere modernizar su sistema de gestion.
+actualmente, llevan un registro manual de sus mascotas, clientes y ventas, lo cual es muy ineficiente.
+
+Solucion ofrecida:
+modernizarel sistemade gestionde la tienda "Patas Felices" usando programacion orientada a objetos(POO) en Python
+Le ofreceremos:
+→ registro de mascotas
+→ registro de clientes
+→ registro de productos
+→ gestion de ventas
+→ Version interactiva Para usarlo en consola
